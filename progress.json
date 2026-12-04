@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:54:09.231Z",
+  "generated_at": "2026-12-04T07:33:01.895Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1658,6 +1658,19 @@
       "last_pushed_at": "2026-11-28T07:54:08.481Z",
       "language": "python",
       "lines": 92
+    },
+    "problem:151": {
+      "kind": "problem",
+      "id": "151",
+      "title": "Dropout Layer",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/151",
+      "path": "problems/0151-dropout-layer",
+      "first_solved_at": "2026-12-04T07:32:59.974Z",
+      "last_pushed_at": "2026-12-04T07:32:59.974Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
